@@ -1,4 +1,4 @@
-# 🏭 JD Rubber Industries Website
+# 🏭 JD Rubber Industries 
 
 A modern, responsive static website developed for **JD Rubber Industries**, a rubber manufacturing company based in Hyderabad, India.
 
